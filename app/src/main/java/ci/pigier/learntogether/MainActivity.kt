@@ -81,7 +81,6 @@ fun Learn(m1: String, m2: String, m3: String, modifier: Modifier = Modifier) {
             painter = image,
             contentDescription = null,
             contentScale = ContentScale.Fit,
-            //alpha = 0.5F,
 
         )
         Texts(
