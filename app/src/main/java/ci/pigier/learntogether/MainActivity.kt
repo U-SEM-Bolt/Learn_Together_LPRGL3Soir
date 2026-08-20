@@ -76,8 +76,8 @@ fun Learn(m1: String, m2: String, m3: String, modifier: Modifier = Modifier) {
     val image = painterResource(R.drawable.bg_compose_background)
 
     Box(
-//        modifier= Modifier.padding(top = 36.dp,
-//            bottom = 36.dp)
+        modifier= Modifier.padding(top = 36.dp,
+            bottom = 36.dp)
     ) {
         Column(
             modifier = Modifier.fillMaxSize()
