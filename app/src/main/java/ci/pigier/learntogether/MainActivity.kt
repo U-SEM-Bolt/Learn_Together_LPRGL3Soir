@@ -80,8 +80,7 @@ fun Learn(m1: String, m2: String, m3: String, modifier: Modifier = Modifier) {
         Image(
             painter = image,
             contentDescription = null,
-            contentScale = ContentScale.Fit,
-
+            contentScale = ContentScale.Fit
         )
         Texts(
             str1 = m1,
@@ -90,7 +89,6 @@ fun Learn(m1: String, m2: String, m3: String, modifier: Modifier = Modifier) {
             modifier = Modifier
                 .fillMaxSize()
                 .padding(8.dp)
-
         )
     }
 }
