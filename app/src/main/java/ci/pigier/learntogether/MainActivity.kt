@@ -42,6 +42,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
+//La fonction qui contiendra les différents textes
 @Composable
 fun Texts(str1: String, str2: String, str3: String, modifier: Modifier = Modifier) {
     Column(
@@ -70,14 +71,12 @@ fun Texts(str1: String, str2: String, str3: String, modifier: Modifier = Modifie
         )
     }
 }
-
+//La fonction qui contiendra l'image et les textes
 @Composable
 fun Learn(m1: String, m2: String, m3: String, modifier: Modifier = Modifier) {
     val image = painterResource(R.drawable.bg_compose_background)
 
     Box(
-//        modifier= Modifier.padding(top = 36.dp,
-//            bottom = 36.dp)
     ) {
         Column(
             modifier = Modifier.fillMaxSize()
